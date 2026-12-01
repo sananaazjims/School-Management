@@ -121,6 +121,8 @@ class StudentDashboardActivity : AppCompatActivity() {
             Tile("timetable", "⏰", "Time Table", "#9C27B0", TimetableActivity::class.java),
             Tile("exams", "🎓", "Exams", "#F57C00", ExamScheduleActivity::class.java),
             Tile("material", "📖", "Study Material", "#5E35B1", StudyMaterialActivity::class.java),
+            Tile("syllabus", "📘", "Syllabus", "#00897B", SyllabusViewActivity::class.java),
+            Tile("quiz", "🧠", "Quizzes", "#6A1B9A", StudentQuizzesActivity::class.java),
             Tile("messages", "💬", "Messages", "#3949AB", MessagesActivity::class.java),
             Tile("notices", "📢", "Notices", "#3F51B5", ViewNoticesActivity::class.java),
             Tile("fees", "💰", "Fees", "#009688", FeeStatusActivity::class.java),
@@ -289,6 +291,14 @@ class StudentDashboardActivity : AppCompatActivity() {
                     .addOnFailureListener { setBadge("messages", unread) }
             }
         if (classId.isEmpty()) return
+
+        val quizzesSeen = LastSeenStore.get(this, "quizzes")
+        db.collection(FirebaseHelper.COL_QUIZZES)
+            .whereEqualTo("classId", classId)
+            .get()
+            .addOnSuccessListener { snapshot ->
+                setBadge("quiz", snapshot.documents.count { (it.getLong("timestamp") ?: 0L) > quizzesSeen })
+            }
 
         db.collection(FirebaseHelper.COL_HOMEWORK)
             .whereEqualTo("classId", classId)

@@ -172,6 +172,8 @@ class TeacherDashboardActivity : AppCompatActivity() {
             Item("leave", "✉️", "My Leave", "Apply for your own leave", MyLeaveRequestsActivity::class.java),
             Item("about", "🏫", "About School", "Bio, website and social links", AboutSchoolActivity::class.java),
             Item("messages", "💬", "Messages", "Chat with parents and students", MessagesActivity::class.java),
+            Item("syllabus", "🗂️", "Syllabus Tracker", "Tick off chapters as you teach", SyllabusActivity::class.java),
+            Item("quizzes", "🧠", "Quizzes", "Short quizzes that mark themselves", TeacherQuizzesActivity::class.java),
             Item("material", "📖", "Study Material", "Share links with your classes", StudyMaterialActivity::class.java),
             Item("profile", "👤", "My Profile", "Your personal details", TeacherProfileActivity::class.java),
             Item("logout", "🚪", "Logout", "Sign out of the app", null)
@@ -196,7 +198,7 @@ class TeacherDashboardActivity : AppCompatActivity() {
 
         // Menu rows, grouped
         val groups = mutableListOf<Pair<String, List<String>>>()
-        groups.add("TEACHING" to listOf("homework", "assignments", "material"))
+        groups.add("TEACHING" to listOf("homework", "assignments", "material", "syllabus", "quizzes"))
         if (isClassTeacher) groups.add("MY CLASS · $myClassId" to listOf("attendance", "marks", "timetable", "exams"))
         groups.add("MESSAGES" to (if (isClassTeacher) listOf("messages", "notices", "leave", "classLeave") else listOf("messages", "notices", "leave")))
         groups.add("SCHOOL & ACCOUNT" to listOf("about", "profile", "logout"))

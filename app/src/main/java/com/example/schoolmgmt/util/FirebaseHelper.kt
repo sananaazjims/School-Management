@@ -28,6 +28,8 @@ object FirebaseHelper {
     const val COL_NOTIFICATIONS = "notifications"
     const val COL_STAFF_ATTENDANCE = "staffAttendance"
     const val COL_PROMOTION_LOG = "promotionLog"
+    const val COL_SYLLABUS = "syllabus"
+    const val COL_QUIZZES = "quizzes"
     const val COL_SCHOOL = "school"
     const val COL_USERS = "users"
     const val COL_CLASSES = "classes"

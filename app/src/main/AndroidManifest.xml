@@ -48,6 +48,13 @@
         <activity android:name=".common.MessagesActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
         <activity android:name=".common.ClassUpdatesActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
 
+        <activity android:name=".teacher.SyllabusActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".student.SyllabusViewActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".teacher.TeacherQuizzesActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".teacher.CreateQuizActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".teacher.QuizResultsActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".student.StudentQuizzesActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".student.TakeQuizActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
         <activity android:name=".teacher.StudyMaterialActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
         <activity android:name=".student.StudyMaterialActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
         <activity android:name=".admin.ParentsActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />

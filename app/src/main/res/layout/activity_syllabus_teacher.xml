@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F8F7">
+
+    <LinearLayout
+        android:id="@+id/rootLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Syllabus Tracker" android:textColor="#004D40" android:textSize="20sp" android:textStyle="bold"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Tick chapters as you finish them. Parents and students see your progress." android:textColor="#6B7F7A" android:textSize="13sp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:background="@drawable/t_card_bg" android:elevation="2dp" android:orientation="vertical" android:padding="14dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CLASS AND SUBJECT" android:textColor="#00796B" android:textSize="12sp" android:textStyle="bold"/>
+            <Spinner android:id="@+id/subjectSpinner" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/progressText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textColor="#004D40" android:textSize="14sp" android:textStyle="bold"/>
+            <ProgressBar android:id="@+id/progressBar" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="12dp" android:layout_marginTop="6dp" android:max="100"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/chaptersContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:orientation="vertical"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:background="@drawable/t_card_bg" android:elevation="2dp" android:orientation="vertical" android:padding="14dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ADD CHAPTERS" android:textColor="#00796B" android:textSize="12sp" android:textStyle="bold"/>
+            <EditText android:id="@+id/addField" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="top" android:hint="One chapter per line. You can paste the whole list." android:inputType="textMultiLine|textCapSentences" android:minLines="3"/>
+            <Button android:id="@+id/addButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Add chapters"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
