@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16dp" android:text="Edit School Info" android:textSize="20sp" android:textStyle="bold"/>
+
+        <EditText android:id="@+id/nameField" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="School name"/>
+        <EditText android:id="@+id/taglineField" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Short bio / tagline (e.g. Learning for life)" android:maxLength="100"/>
+        <EditText android:id="@+id/aboutField" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="top" android:hint="Short description about the school" android:inputType="textMultiLine" android:minLines="5"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="LINKS (optional)" android:textColor="#1565C0" android:textSize="12sp" android:textStyle="bold"/>
+        <EditText android:id="@+id/websiteField" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Website (https://...)" android:inputType="textUri"/>
+        <EditText android:id="@+id/facebookField" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Facebook page link" android:inputType="textUri"/>
+        <EditText android:id="@+id/instagramField" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Instagram profile link" android:inputType="textUri"/>
+        <EditText android:id="@+id/youtubeField" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="YouTube channel link" android:inputType="textUri"/>
+
+        <Button android:id="@+id/saveButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="Save"/>
+
+    </LinearLayout>
+</ScrollView>

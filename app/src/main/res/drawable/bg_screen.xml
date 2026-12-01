@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Deep navy base -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#22324E" />
+        </shape>
+    </item>
+
+    <!-- Large cream glow behind the card -->
+    <item
+        android:width="500dp"
+        android:height="500dp"
+        android:gravity="center">
+        <shape android:shape="oval">
+            <solid android:color="#F8F6F1" />
+        </shape>
+    </item>
+
+    <!-- Soft cobalt corner accent -->
+    <item
+        android:width="230dp"
+        android:height="230dp"
+        android:gravity="top|end"
+        android:right="-75dp"
+        android:top="-75dp">
+        <shape android:shape="oval">
+            <solid android:color="#4673E6" />
+        </shape>
+    </item>
+
+    <!-- Coral accent -->
+    <item
+        android:width="90dp"
+        android:height="90dp"
+        android:gravity="bottom|start"
+        android:left="28dp"
+        android:bottom="60dp">
+        <shape android:shape="oval">
+            <solid android:color="#E77C65" />
+        </shape>
+    </item>
+
+
+</layer-list>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Admin Profile"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView android:id="@+id/roleText" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:text="Role: Admin"/>
+        <TextView android:id="@+id/emailText" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:layout_marginTop="10dp"/>
+
+        <EditText android:id="@+id/nameField" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Full name" android:layout_marginTop="16dp"/>
+        <EditText android:id="@+id/phoneField" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Phone No" android:inputType="phone" android:layout_marginTop="8dp"/>
+
+        <Button android:id="@+id/saveButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Save Changes" android:layout_marginTop="20dp"/>
+        <Button android:id="@+id/logoutButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Logout" android:layout_marginTop="12dp"/>
+
+    </LinearLayout>
+</ScrollView>

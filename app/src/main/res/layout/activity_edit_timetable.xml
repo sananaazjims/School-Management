@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Class Timetable"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- VIEW MODE -->
+    <LinearLayout
+        android:id="@+id/viewModeLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Monday" android:textStyle="bold" android:layout_marginTop="12dp"/>
+                <TextView android:id="@+id/mondayDisplay" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Not set"/>
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tuesday" android:textStyle="bold" android:layout_marginTop="12dp"/>
+                <TextView android:id="@+id/tuesdayDisplay" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Not set"/>
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Wednesday" android:textStyle="bold" android:layout_marginTop="12dp"/>
+                <TextView android:id="@+id/wednesdayDisplay" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Not set"/>
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Thursday" android:textStyle="bold" android:layout_marginTop="12dp"/>
+                <TextView android:id="@+id/thursdayDisplay" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Not set"/>
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Friday" android:textStyle="bold" android:layout_marginTop="12dp"/>
+                <TextView android:id="@+id/fridayDisplay" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Not set"/>
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Saturday" android:textStyle="bold" android:layout_marginTop="12dp"/>
+                <TextView android:id="@+id/saturdayDisplay" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Not set"/>
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sunday" android:textStyle="bold" android:layout_marginTop="12dp"/>
+                <TextView android:id="@+id/sundayDisplay" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Not set"/>
+
+            </LinearLayout>
+        </ScrollView>
+
+        <Button android:id="@+id/editButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Edit Timetable" android:layout_marginTop="16dp"/>
+    </LinearLayout>
+
+    <!-- EDIT MODE -->
+    <LinearLayout
+        android:id="@+id/editModeLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+
+                <EditText android:id="@+id/mondayField" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Monday (e.g. 9-10 English, 10-11 Maths)"/>
+                <EditText android:id="@+id/tuesdayField" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Tuesday" android:layout_marginTop="8dp"/>
+                <EditText android:id="@+id/wednesdayField" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Wednesday" android:layout_marginTop="8dp"/>
+                <EditText android:id="@+id/thursdayField" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Thursday" android:layout_marginTop="8dp"/>
+                <EditText android:id="@+id/fridayField" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Friday" android:layout_marginTop="8dp"/>
+                <EditText android:id="@+id/saturdayField" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Saturday" android:layout_marginTop="8dp"/>
+                <EditText android:id="@+id/sundayField" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Sunday" android:layout_marginTop="8dp"/>
+
+            </LinearLayout>
+        </ScrollView>
+
+        <Button android:id="@+id/saveButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Save Timetable" android:layout_marginTop="16dp"/>
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <application
+        android:name=".SchoolApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Material3.Light.NoActionBar"
+        >
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.SchoolMgmt"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".auth.LoginActivity"
+            android:exported="true"
+            android:theme="@style/Theme.SchoolMgmt.AppCompat">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".admin.AdminProfileActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+
+        <activity android:name=".admin.ReportsActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+
+        <activity android:name=".common.ChatActivity" android:exported="false" android:windowSoftInputMode="adjustResize" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".common.MessagesActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".common.ClassUpdatesActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+
+        <activity android:name=".teacher.StudyMaterialActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".student.StudyMaterialActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".admin.ParentsActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".student.ProgressReportActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".student.ExamScheduleActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".student.HallTicketActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".teacher.ExamScheduleEditActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".student.SupportActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".admin.SupportTicketsActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".admin.BulkImportActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".admin.PromoteStudentsActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".admin.StaffAttendanceActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".common.AboutSchoolActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".admin.EditSchoolInfoActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".admin.EditUserActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".teacher.UploadMarksActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".student.ViewAttendanceActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".student.ViewMarksActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".teacher.UploadHomeworkActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".student.ViewHomeworkActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".admin.ManageUsersActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".admin.AddStudentActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".admin.AddTeacherActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".admin.AdminDashboardActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".admin.PostNoticeActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".teacher.TeacherDashboardActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".teacher.ViewNoticesActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".student.StudentProfileActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".teacher.TeacherProfileActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".teacher.MyLeaveRequestsActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".teacher.ClassLeaveRequestsActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".student.MyLeaveRequestsActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".admin.LeaveRequestsActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".teacher.MyAssignmentsActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".teacher.TimetableActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".student.TimetableActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".admin.FeeStructureActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".admin.RecordFeePaymentActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".student.FeeStatusActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".student.ViewNoticesActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".teacher.MarkAttendanceActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+        <activity android:name=".student.StudentDashboardActivity" android:exported="false" android:theme="@style/Theme.SchoolMgmt.AppCompat" />
+
+    </application>
+
+</manifest>

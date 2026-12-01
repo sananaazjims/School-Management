@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E9EAF5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Exam Schedule" android:textSize="20sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/examNameText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" android:textSize="15sp" android:textColor="#616161"/>
+
+        <LinearLayout android:id="@+id/tableContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/tile_bg" android:padding="8dp"/>
+
+        <TextView android:id="@+id/instructionsText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:textSize="13sp"/>
+
+        <Button android:id="@+id/hallTicketButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="View Hall Ticket" android:visibility="gone"/>
+
+    </LinearLayout>
+</ScrollView>
