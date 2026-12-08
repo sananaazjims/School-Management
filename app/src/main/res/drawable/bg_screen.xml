@@ -26,21 +26,21 @@
         android:right="-75dp"
         android:top="-75dp">
         <shape android:shape="oval">
-            <solid android:color="#4673E6" />
+            <solid android:color="#1E88E5" />
         </shape>
     </item>
 
-    <!-- Coral accent -->
-    <item
-        android:width="90dp"
-        android:height="90dp"
-        android:gravity="bottom|start"
-        android:left="28dp"
-        android:bottom="60dp">
-        <shape android:shape="oval">
-            <solid android:color="#E77C65" />
-        </shape>
-    </item>
+<!--    &lt;!&ndash; Coral accent &ndash;&gt;-->
+<!--    <item-->
+<!--        android:width="90dp"-->
+<!--        android:height="90dp"-->
+<!--        android:gravity="bottom|start"-->
+<!--        android:left="28dp"-->
+<!--        android:bottom="60dp">-->
+<!--        <shape android:shape="oval">-->
+<!--            <solid android:color="#E77C65" />-->
+<!--        </shape>-->
+<!--    </item>-->
 
 
 </layer-list>

@@ -1,20 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#E9EAF5"
+    android:background="#F5F9FF"
     android:orientation="vertical"
     android:padding="16dp">
 
-    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:text="Support Requests" android:textSize="20sp" android:textStyle="bold"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Support Requests"
+        android:textColor="#0D47A1"
+        android:textSize="22sp"
+        android:textStyle="bold" />
 
-    <RadioGroup android:id="@+id/tabGroup" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
-        <RadioButton android:id="@+id/openTab" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:checked="true" android:text="Open"/>
-        <RadioButton android:id="@+id/resolvedTab" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Resolved"/>
-    </RadioGroup>
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        card_view:cardBackgroundColor="#FFFFFF"
+        card_view:cardCornerRadius="12dp"
+        card_view:cardElevation="2dp">
 
-    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="12dp">
-        <LinearLayout android:id="@+id/ticketsContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+        <RadioGroup
+            android:id="@+id/tabGroup"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:orientation="horizontal"
+            android:padding="4dp">
+
+            <RadioButton
+                android:id="@+id/openTab"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:buttonTint="#1E88E5"
+                android:checked="true"
+                android:gravity="center"
+                android:text="Open"
+                android:textColor="#0D47A1"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <RadioButton
+                android:id="@+id/resolvedTab"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:buttonTint="#1E88E5"
+                android:gravity="center"
+                android:text="Resolved"
+                android:textColor="#0D47A1"
+                android:textSize="14sp" />
+        </RadioGroup>
+    </androidx.cardview.widget.CardView>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/ticketsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="8dp" />
     </ScrollView>
 
 </LinearLayout>

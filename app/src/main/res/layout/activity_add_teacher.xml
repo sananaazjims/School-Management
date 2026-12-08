@@ -20,7 +20,8 @@
             android:paddingTop="30dp"
             android:paddingEnd="24dp"
             android:paddingBottom="34dp"
-            android:background="#15233D">
+            android:background="@drawable/header_bg"
+            >
 
             <TextView
                 android:layout_width="wrap_content"
